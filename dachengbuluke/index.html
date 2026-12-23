@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大成布鲁可积木人_大成布鲁可积木人官方旗舰_布鲁可积木人拼装攻略</title>
+<meta name="description" content="大成布鲁可积木人品牌官网，专注布鲁可积木人拼装模型、关节可动人偶与正版授权系列，提供拼装指南、新品资讯与收藏玩法。">
+<meta name="keywords" content="大成布鲁可积木人,布鲁可积木人,积木人拼装,可动人偶,积木模型">
+<link rel="canonical" href="https://www.dacheng-bloke.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大成布鲁可积木人_大成布鲁可积木人官方旗舰_布鲁可积木人拼装攻略">
+<meta property="og:description" content="大成布鲁可积木人品牌官网，专注布鲁可积木人拼装模型、关节可动人偶与正版授权系列。">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#143593;
+  --brand-light:#e8eefd;
+  --accent:#ff6b35;
+  --ink:#181c2b;
+  --ink-soft:#4b5468;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,79,216,.10);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:999}
+
+/* ---------- 顶栏 ---------- */
+header.site{
+  position:sticky;top:0;z-index:80;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 38px;
+  background:linear-gradient(135deg,var(--brand),#5a86ff);
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 4px 12px rgba(31,79,216,.28);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(255,107,53,.16),transparent 60%),
+    radial-gradient(760px 420px at 8% 88%,rgba(31,79,216,.14),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef3fe 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-light);padding:.34rem .78rem;border-radius:999px;letter-spacing:.04em;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.3;margin:.9rem 0 1rem;letter-spacing:-.01em}
+h1 .hl{color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid transparent;border-radius:12px;
+  padding:.72rem 1.35rem;font-size:.96rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cfd9f5}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .5s cubic-bezier(.2,.7,.3,1);
+}
+.hero-visual:hover img{transform:translateY(-6px) scale(1.012)}
+.badge-float{
+  position:absolute;left:-12px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.badge-float i{width:9px;height:9px;border-radius:50%;background:#22b573;display:inline-block;animation:pulse 1.8s infinite}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.9vw,2rem);margin:.3rem 0 .6rem;letter-spacing:-.01em}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.sec-tag{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.14em;text-transform:uppercase}
+.alt{background:linear-gradient(180deg,#ffffff,#f2f6ff)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,79,216,.14);border-color:#c3d1f7}
+.card-img{aspect-ratio:16/10;background:var(--brand-light);overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.2,.7,.3,1)}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.04rem;margin:0 0 .45rem;line-height:1.5}
+.card-body p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-soft);flex:1}
+.pill{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);margin-bottom:.55rem;align-self:flex-start;
+}
+.pill.warm{background:#fff0e8;color:#c2501f}
+
+/* 筛选与搜索 */
+.toolbar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;flex:1 1 260px;max-width:380px;transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,79,216,.12)}
+.search-box input{border:0;outline:0;font-size:.94rem;font-family:inherit;flex:1;color:var(--ink);background:transparent}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,79,216,.24)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 卡片操作 */
+.card-actions{display:flex;gap:.5rem;padding:0 1.15rem 1.1rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.38rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#f4f7ff}
+.icon-btn.liked{border-color:#ff6b35;color:#c2501f;background:#fff3ec}
+.icon-btn.saved{border-color:#22b573;color:#187a4e;background:#ecfbf3}
+
+/* 特色区 */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.feature-row.rev .feature-text{order:2}
+.feature-text h3{font-size:1.3rem;margin:.3rem 0 .8rem}
+.feature-text p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.96rem}
+.ticks{list-style:none;padding:0;margin:0 0 1rem}
+.ticks li{position:relative;padding-left:1.6rem;margin-bottom:.45rem;font-size:.93rem;color:var(--ink-soft)}
+.ticks li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.1rem;height:1.1rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.72rem;font-weight:800;
+  display:grid;place-items:center;
+}
+.feature-img img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),#c3d1f7)}
+.timeline li{position:relative;margin-bottom:1.35rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* 团队 */
+.team-card{text-align:center;padding:1.4rem 1.1rem}
+.team-card img{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid var(--brand-light)}
+.team-card h3{margin:0 0 .25rem;font-size:1rem}
+.team-card span{font-size:.82rem;color:var(--accent);font-weight:700}
+.team-card p{font-size:.88rem;color:var(--ink-soft);margin:.6rem 0 0}
+
+/* FAQ */
+.faq{max-width:56rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item.open{border-color:#c3d1f7;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{
+  flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.9rem;font-weight:800;transition:transform .25s,background .2s;
+}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 订阅 / 表单 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#5a86ff);
+  border-radius:22px;padding:2.2rem;color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:0 18px 40px rgba(20,53,147,.28);
+}
+.subscribe h2{margin:0 0 .6rem;font-size:1.5rem}
+.subscribe p{margin:0;color:#dbe4ff;font-size:.94rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;border:0;border-radius:12px;padding:.75rem .9rem;font-size:.94rem;font-family:inherit;color:var(--ink);
+}
+.sub-form input:focus-visible{outline:3px solid var(--accent)}
+.sub-form .btn{background:#fff;color:var(--brand-dark)}
+.sub-form .btn:hover{background:#eef3fe}
+.form-note{grid-column:1/-1;margin:.2rem 0 0;font-size:.86rem;color:#c9d6ff;min-height:1.2em}
+
+/* Toast / 弹窗 / 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(24,28,43,.32);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,22,36,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:210;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.26);
+  transform:translateY(12px) scale(.98);transition:.28s;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{margin:0 0 .6rem;font-size:1.12rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+.modal .btn{padding:.55rem 1.1rem;font-size:.9rem}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(31,79,216,.36);opacity:0;pointer-events:none;transition:.28s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* 页脚 */
+footer.site{background:#131a2c;color:#aab4cd;padding:3rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.02em}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:#aab4cd;display:block;margin-bottom:.5rem}
+.foot-grid a:hover{color:#fff}
+.foot-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;margin-bottom:.7rem}
+.foot-bottom{border-top:1px solid #263048;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#7f8aa6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 2.2rem}
+  .hero-visual{order:-1}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr;padding:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4%;gap:.2rem;box-shadow:0 14px 26px rgba(24,28,43,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem .8rem}
+  .feature-row{grid-template-columns:1fr;gap:1.4rem}
+  .feature-row.rev .feature-text{order:0}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .badge-float{position:static;margin-top:.9rem;display:inline-flex}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  .toast{bottom:86px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap topbar">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">大成</span>
+      <span>大成布鲁可积木人</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#series">系列</a>
+      <a href="#craft">工艺</a>
+      <a href="#guide">拼装指南</a>
+      <a href="#news">动态</a>
+      <a href="#team">团队</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow"><span class="dot"></span>2026 冬季新品 · 正版授权系列</span>
+        <h1 id="hero-title">大成布鲁可积木人：让拼装与把玩，成为一场<span class="hl">指尖的创造</span></h1>
+        <p class="lead">从零件精度到关节阻尼，从授权设计到收藏陈列，大成布鲁可积木人专注打磨每一处细节。我们以布鲁可积木人的拼装结构为核心，为玩家提供可动、可换装、可长期收藏的人偶体验。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#series">浏览积木人系列</a>
+          <a class="btn btn-ghost" href="#guide">查看拼装指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>授权角色库</span></div>
+          <div><strong>0.02mm</strong><span>零件配合公差</span></div>
+          <div><strong>32处</strong><span>可动关节位</span></div>
+          <div><strong>96%</strong><span>玩家复购意愿</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/dacheng-bloke-hero/900/700" alt="大成布鲁可积木人可动拼装人偶成品展示，米白背景上的关节结构与零件细节" width="900" height="700" fetchpriority="high">
+        <span class="badge-float"><i></i>本月拼装挑战赛进行中</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 系列 -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Series</span>
+        <h2 id="series-title">大成布鲁可积木人系列总览</h2>
+        <p>不同题材、不同难度、不同把玩节奏，找到最适合你的那一款布鲁可积木人。以下系列均在正版授权基础上完成结构再设计，支持无工具快拆。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索系列、角色或关键词" aria-label="搜索积木人系列">
+        </div>
+        <div class="chips" role="group" aria-label="系列筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="机甲">机甲</button>
+          <button class="chip" data-filter="英雄">英雄</button>
+          <button class="chip" data-filter="国风">国风</button>
+          <button class="chip" data-filter="潮玩">潮玩</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="seriesGrid">
+
+        <article class="card" data-cat="机甲" data-text="星环机甲 大成布鲁可积木人 重装 可动">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-mecha/700/440" alt="星环重装机甲型大成布鲁可积木人，蓝灰涂装与肩甲关节结构" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill">机甲</span>
+            <h3>星环 · 重装机甲型</h3>
+            <p>外层装甲可分层拆卸，肩肘腕三段阻尼关节，支持持握武器造型。说明书采用分色图解，新手约 90 分钟可完成主体拼装。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>128</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="英雄" data-text="苍穹守护者 英雄 大成布鲁可积木人 披风">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-hero/700/440" alt="苍穹守护者英雄系列大成布鲁可积木人，可更换披风与面部表情件" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill">英雄</span>
+            <h3>苍穹守护者 · 换装版</h3>
+            <p>附三套表情件与两件披风，磁吸式胸甲实现快速形态切换，适合摆拍与桌面叙事陈列。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>214</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国风" data-text="山海异兽 国风 大成布鲁可积木人 纹样">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-guofeng/700/440" alt="山海异兽国风系列大成布鲁可积木人，青绿配色与云纹印花零件" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill warm">国风</span>
+            <h3>山海异兽 · 云纹典藏</h3>
+            <p>以传统云纹、鳞片纹样转印于零件表面，配色取自矿物颜料，拼装过程如同一次小型纹样考古。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>176</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="潮玩" data-text="街头涂鸦 潮玩 大成布鲁可积木人 联名">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-street/700/440" alt="街头涂鸦潮玩系列大成布鲁可积木人，彩色喷漆风格零件与滑板配件" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill">潮玩</span>
+            <h3>街头涂鸦 · 联名款</h3>
+            <p>与独立插画师合作的限定配色，附可替换滑板与喷漆罐配件，零件表面采用哑光喷涂工艺。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>302</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="机甲" data-text="深空探测 机甲 大成布鲁可积木人 工程">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-space/700/440" alt="深空探测工程机甲型大成布鲁可积木人，机械臂与多关节支架细节" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill">机甲</span>
+            <h3>深空探测 · 工程型</h3>
+            <p>面向进阶玩家的高密度结构，包含可伸缩机械臂与折叠支架，完成后可独立站立于展示底座。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>95</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="英雄" data-text="极光法师 英雄 大成布鲁可积木人 特效">
+          <div class="card-img"><img src="https://picsum.photos/seed/bloke-mage/700/440" alt="极光法师英雄系列大成布鲁可积木人，半透明特效件与可动长袍" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <span class="pill warm">英雄</span>
+            <h3>极光法师 · 特效件版</h3>
+            <p>配套半透明光效件，可拼接出施法瞬间的动态造型，长袍采用软胶分片，避免关节干涉。</p>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" data-like>♥ 点赞 <b>158</b></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyNote" hidden>没有找到匹配的系列，换个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section id="craft" class="alt" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Craft</span>
+        <h2 id="craft-title">为什么大成布鲁可积木人值得慢慢拼</h2>
+        <p>积木人的乐趣一半在拼装，一半在把玩。我们把这两半都当作产品本身来设计。</p>
+      </div>
+
+      <div class="feature-row" style="margin-bottom:2.6rem">
+        <div class="feature-text">
+          <h3>结构优先：先想清楚关节，再谈造型</h3>
+          <p>大成布鲁可积木人的每一个关节位都经过反复开模验证。我们优先保证可动范围与稳定性之间的平衡，让布鲁可积木人在摆放半年之后，依然能稳稳举起手臂。</p>
+          <ul class="ticks">
+            <li>三段式肩关节，避免大臂外展时的零件碰撞</li>
+            <li>脚踝前后两段阻尼，重心偏移也能站稳</li>
+            <li>零件卡扣采用定向防呆，误插即可察觉</li>
+            <li>大件与小件分区包装，减少遗失风险</li>
+          </ul>
+          <a class="btn btn-ghost" href="#guide">阅读完整拼装指南</a>
+        </div>
+        <div class="feature-img">
+          <img src="https://picsum.photos/seed/bloke-craft1/760/520" alt="大成布鲁可积木人关节结构特写，展示肩部与肘部的分段式连接件" loading="lazy" width="760" height="520">
+        </div>
+      </div>
+
+      <div class="feature-row rev">
+        <div class="feature-text">
+          <h3>手感优先：让拼装过程本身成为享受</h3>
+          <p>我们相信，拆件时的阻力、扣合时的清脆声响、换装时的顺畅程度，都属于产品体验的一部分。大成布鲁可积木人在材料选择上兼顾韧性与耐磨，长期把玩不易出现白痕与松动。</p>
+          <ul class="ticks">
+            <li>哑光与半光双工艺，减少指纹残留</li>
+            <li>边角做微倒角处理，降低零件毛刺感</li>
+            <li>附赠拆装工具与备用连接件</li>
+            <li>收纳盒收纳袋成套配置，方便整理</li>
+          </ul>
+        </div>
+        <div class="feature-img">
+          <img src="https://picsum.photos/seed/bloke-craft2/760/520" alt="玩家手持大成布鲁可积木人零件完成扣合，桌面摆放拼装工具与收纳盒" loading="lazy" width="760" height="520">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拼装指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Guide</span>
+        <h2 id="guide-title">大成布鲁可积木人拼装指南：从开盒到陈列的四步法</h2>
+        <p>无论你是第一次接触布鲁可积木人，还是已经收藏了十几个系列，这套流程都能帮你把拼装效率与成果质量同时提上来。</p>
+      </div>
+
+      <div class="grid g4">
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/guide-1/600/400" alt="大成布鲁可积木人开盒清点，说明书与分袋零件整齐排列" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="pill">第一步</span>
+            <h3>开盒清点与分袋</h3>
+            <p>按说明书的分袋编号逐袋核对，绿色连接件与灰色结构件分开放置。可准备浅盘或分格收纳盒，避免小件滚动遗失。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/guide-2/600/400" alt="大成布鲁可积木人骨架拼装，玩家正在扣合腿部关节结构" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="pill">第二步</span>
+            <h3>先搭骨架，再上外甲</h3>
+            <p>骨架阶段决定最终可动范围。扣合时听到“咔”声即为到位，不要用力挤压。装完骨架先做一次手臂环绕测试，确认无干涉。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/guide-3/600/400" alt="大成布鲁可积木人外甲安装，装甲片与纹样零件逐片装上" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="pill">第三步</span>
+            <h3>外甲分层安装</h3>
+            <p>外甲由内向外分层安装，先贴装饰片，再上主装甲。若出现扣不到位的情况，多半是邻近零件方向反了，拆下重装即可。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/guide-4/600/400" alt="大成布鲁可积木人成品摆放于展示架上，配合灯光与底座陈列" loading="lazy" width="600" height="400"></div>
+          <div class="card-body">
+            <span class="pill">第四步</span>
+            <h3>摆姿与陈列</h3>
+            <p>善用重心：单脚站立时把支撑脚向外转 15 度，另一腿略屈。长期陈列建议每三个月微调姿态，减少固定方向的关节疲劳。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid g2" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-body">
+            <span class="pill warm">进阶技巧</span>
+            <h3>让布鲁可积木人更有“戏”的三个小动作</h3>
+            <p>第一，头部轻微侧倾可以让眼神方向更明确；第二，手臂与躯干保持不完全对称，姿态会更自然；第三，利用特效件或配件制造前后层次，照片的纵深感立刻显现。大成布鲁可积木人的关节设计允许你反复尝试不同组合，不必担心损耗。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill warm">保养建议</span>
+            <h3>日常陈列与清洁</h3>
+            <p>避免长时间阳光直射，防止零件颜色发白。清洁时使用软毛刷与中性清洁剂，不要使用酒精擦拭印刷面。长期不把玩时，建议将人偶拆回半骨架状态收纳入盒，可以显著延长关节寿命，也方便下次快速重新拼装。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" class="alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">News</span>
+        <h2 id="news-title">大成布鲁可积木人近期动态</h2>
+        <p>新品发布、拼装活动与玩家共创进展，都在这里同步更新。</p>
+      </div>
+
+      <div class="grid g2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-01">2026 年 12 月</time>
+            <h3>冬季典藏系列开放预订</h3>
+            <p>山海异兽云纹典藏款与极光法师特效件版同步开放预订，首批附赠纹样贴纸与定制底座，预计 12 月下旬陆续发货。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-18">2026 年 11 月</time>
+            <h3>年度拼装挑战赛启动</h3>
+            <p>以“我的布鲁可积木人姿态”为主题，玩家提交成品照片与拼装笔记即可参与评选，优胜作品将在官网陈列墙展示并获得限定配件包。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-27">2026 年 10 月</time>
+            <h3>关节结构 v4 版本上线</h3>
+            <p>新一代肩肘关节在保持原有可动范围的前提下，提升了阻尼稳定性，适配后续所有大成布鲁可积木人新系列。</p>
+          </li>
+          <li>
+            <time datetime="2026-09-15">2026 年 09 月</time>
+            <h3>玩家共创角色库征集结束</h3>
+            <p>共收到 2,300 余份角色设定投稿，团队已完成初筛，预计明年春季公布首批共创角色原型。</p>
+          </li>
+        </ol>
+
+        <div class="grid" style="gap:1.2rem">
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/bloke-news1/700/420" alt="大成布鲁可积木人冬季典藏系列线下展示台，玩家驻足拍摄成品" loading="lazy" width="700" height="420"></div>
+            <div class="card-body">
+              <span class="pill">现场直击</span>
+              <h3>周末门店拼装体验日</h3>
+              <p>现场提供新手体验套件与指导教练，完成即可带走自己的第一只布鲁可积木人，并有机会获得限定色零件。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-img"><img src="https://picsum.photos/seed/bloke-news2/700/420" alt="大成布鲁可积木人玩家收藏墙，多个系列人偶按主题陈列" loading="lazy" width="700" height="420"></div>
+            <div class="card-body">
+              <span class="pill">玩家故事</span>
+              <h3>三年收藏者的陈列笔记</h3>
+              <p>从第一只机甲型开始，如今已收纳三十余款。她分享了按色系分组陈列、用磁吸底座快速换姿的方法。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Team</span>
+        <h2 id="team-title">大成布鲁可积木人背后的设计团队</h2>
+        <p>结构工程师、原型师与涂装设计师共同完成每一款积木人的诞生。</p>
+      </div>
+
+      <div class="grid g4">
+        <article class="card team-card">
+          <img src="https://picsum.photos/seed/team-1/200/200" alt="大成布鲁可积木人结构工程师程砚的工作照" loading="lazy" width="200" height="200">
+          <h3>程砚</h3>
+          <span>结构工程师</span>
+          <p>负责关节与卡扣设计，坚持“先能站，再能摆”的原则，主导 v4 关节方案。</p>
+        </article>
+        <article class="card team-card">
+          <img src="https://picsum.photos/seed/team-2/200/200" alt="大成布鲁可积木人原型师苏晴的工作照" loading="lazy" width="200" height="200">
+          <h3>苏晴</h3>
+          <span>原型师</span>
+          <p>擅长将比例与动态结合，负责山海异兽与极光法师系列的造型定稿。</p>
+        </article>
+        <article class="card team-card">
+          <img src="https://picsum.photos/seed/team-3/200/200" alt="大成布鲁可积木人涂装设计师陆野的工作照" loading="lazy" width="200" height="200">
+          <h3>陆野</h3>
+          <span>涂装设计师</span>
+          <p>专注低饱和与矿物色系研究，让零件在自然光下也保持统一的质感。</p>
+        </article>
+        <article class="card team-card">
+          <img src="https://picsum.photos/seed/team-4/200/200" alt="大成布鲁可积木人说明书设计师何黎的工作照" loading="lazy" width="200" height="200">
+          <h3>何黎</h3>
+          <span>说明书设计师</span>
+          <p>把复杂结构拆成傻瓜式图解，让第一次拼装的人也能顺畅跟上节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于大成布鲁可积木人的常见问题</h2>
+        <p>拼装、保养、售后与收藏，遇到问题先看这里。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大成布鲁可积木人适合没有经验的新手吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>适合。机甲、英雄等基础系列都采用分色图解说明书，零件数量控制在合理区间，第一次拼装通常 60 至 90 分钟可完成主体。建议从标注“入门”的款式开始。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拼装过程中零件扣不到位怎么办？<span class="sign">+</span></button>
+          <div class="faq-a"><p>先确认零件方向是否被防呆结构引导正确，再检查相邻零件是否已完全就位。若仍有阻力，可用附赠拆装工具轻撬取出，避免直接硬压导致连接柱变形。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">丢失了小零件可以单独补件吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。每款大成布鲁可积木人包装内均附有备用连接件，其余零件可凭盒内编号申请补件，常规款补件周期约七个工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">布鲁可积木人长期陈列会出现关节松动吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>正常陈列状态下，结构与阻尼材料可保持稳定。若同一姿态持续数月，建议定期微调关节角度，或拆回半骨架状态收纳，有助于延长使用寿命。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不同系列之间可以互换零件吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>同代关节系统的系列之间，通用连接口可以互换配件与外甲，这也是大成布鲁可积木人鼓励玩家自由创作的重要原因。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="sub-title">订阅大成布鲁可积木人新品与活动通知</h2>
+          <p>留下邮箱，第一时间获取新品预订、拼装挑战赛与限定配件包的消息。我们只发与布鲁可积木人相关的内容。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn" type="submit">立即订阅</button>
+          <p class="form-note" id="subNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="logo-mark" aria-hidden="true">大成</span>大成布鲁可积木人</div>
+        <p>专注可动拼装人偶与关节结构打磨，为玩家提供可拼、可玩、可收藏的布鲁可积木人体验。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <a href="#series">全部系列</a>
+        <a href="#craft">工艺细节</a>
+        <a href="#guide">拼装指南</a>
+      </div>
+      <div>
+        <h4>资讯</h4>
+        <a href="#news">近期动态</a>
+        <a href="#team">设计团队</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <a href="#" id="copyLink">复制本页链接</a>
+        <a href="#" id="reportLink">内容问题反馈</a>
+        <a href="#series">补件申请说明</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大成布鲁可积木人 · 正版授权 · 保留所有权利</span>
+      <span>本站内容与布鲁可积木人拼装、收藏、保养相关</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你的反馈，我们会在两个工作日内核对并回复。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose">好的</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 系列筛选与搜索 ---------- */
+  var grid = document.getElementById('seriesGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 160);
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subNote.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subNote.style.color = '#ffd7c4';
+      return;
+    }
+    subNote.textContent = '订阅成功！新品与活动通知将发送至 ' + val;
+    subNote.style.color = '#d8f7e6';
+    subEmail.value = '';
+    showToast('已成功订阅大成布鲁可积木人通知');
+  });
+
+  /* ---------- 复制链接 / 反馈弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('内容问题反馈', '如发现产品信息、拼装说明或活动时间有任何不准确之处，欢迎反馈给我们的内容团队，我们将尽快核实与更新。');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['series','craft','guide','news','team','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  applyFilters();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大成布鲁可积木人",
+  "alternateName": "大成布鲁可积木人官方旗舰",
+  "url": "https://www.dacheng-bloke.com/",
+  "description": "大成布鲁可积木人品牌官网，专注布鲁可积木人拼装模型、关节可动人偶与正版授权系列，提供拼装指南、新品资讯与收藏玩法。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "knowsAbout": ["布鲁可积木人", "积木人拼装", "可动人偶", "积木模型"],
+  "sameAs": ["https://www.dacheng-bloke.com/series", "https://www.dacheng-bloke.com/news"]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大成布鲁可积木人",
+  "url": "https://www.dacheng-bloke.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.dacheng-bloke.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "大成布鲁可积木人适合没有经验的新手吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "适合。机甲、英雄等基础系列采用分色图解说明书，第一次拼装通常 60 至 90 分钟可完成主体。"}
+    },
+    {
+      "@type": "Question",
+      "name": "布鲁可积木人长期陈列会出现关节松动吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "正常陈列状态下结构稳定，建议定期微调关节角度或拆回半骨架状态收纳以延长寿命。"}
+    },
+    {
+      "@type": "Question",
+      "name": "不同系列之间可以互换零件吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "同代关节系统的系列之间，通用连接口可以互换配件与外甲，支持玩家自由创作。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
